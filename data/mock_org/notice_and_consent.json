@@ -1,0 +1,72 @@
+{
+  "organization_name": "FinServe Bharat Pvt. Ltd.",
+  "generated_at": "2026-12-11T09:36:26.846328+00:00",
+  "domain": "notice_and_consent",
+  "records": [
+    {
+      "record_id": "NOTICE-ONBOARD-V3",
+      "entity_type": "Privacy Notice",
+      "standalone_before_consent": true,
+      "itemized_data_categories": [
+        "full_name",
+        "mobile_number",
+        "pan_number",
+        "email"
+      ],
+      "specified_purposes": [
+        "KYC verification",
+        "Wallet account opening"
+      ],
+      "languages_supported": [
+        "English",
+        "Hindi",
+        "Tamil",
+        "Bengali",
+        "Marathi"
+      ],
+      "withdrawal_link_included": true,
+      "dpbi_complaint_info_included": true,
+      "notes": "Standalone plain-language notice with 8th Schedule language support and DPBI grievance link."
+    },
+    {
+      "record_id": "NOTICE-MARKETING-BUNDLED",
+      "entity_type": "Privacy Notice",
+      "standalone_before_consent": false,
+      "bundled_inside_terms_of_service": true,
+      "itemized_data_categories": [],
+      "specified_purposes": [
+        "General business operations and partner promotions"
+      ],
+      "languages_supported": [
+        "English"
+      ],
+      "withdrawal_link_included": false,
+      "dpbi_complaint_info_included": false,
+      "notes": "Notice is buried inside a 40-page Terms of Service PDF with vague purposes, no itemized fields, and no DPBI complaint details."
+    },
+    {
+      "record_id": "CONSENT-USR-1001",
+      "entity_type": "Consent Log",
+      "user_id": "USR-1001",
+      "consent_mechanism": "explicit_unchecked_checkbox",
+      "bundled_with_service": false,
+      "purpose": "kyc_verification",
+      "consent_timestamp": "2026-10-12T09:15:00Z",
+      "withdrawal_mechanism": "one_click_in_app_toggle",
+      "ease_of_withdrawal_comparable": true,
+      "notes": "Clean, explicit, unbundled consent with instant 1-click withdrawal."
+    },
+    {
+      "record_id": "CONSENT-USR-1002",
+      "entity_type": "Consent Log",
+      "user_id": "USR-1002",
+      "consent_mechanism": "pre_ticked_checkbox",
+      "bundled_with_service": true,
+      "purpose": "third_party_loan_cross_sell",
+      "consent_timestamp": "2026-11-03T11:20:00Z",
+      "withdrawal_mechanism": "email_legal_team_15_business_days",
+      "ease_of_withdrawal_comparable": false,
+      "notes": "Pre-ticked box bundled with app signup; withdrawal requires emailing legal and waiting 15 business days."
+    }
+  ]
+}

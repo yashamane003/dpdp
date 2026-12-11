@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw_docs/
+data/dpdp_legal_store.db
+data/last_audit_report.json

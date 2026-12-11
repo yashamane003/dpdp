@@ -1,0 +1,9 @@
+[project]
+name = "dpdp-act-ai-compliance"
+version = "1.0.0"
+description = "100% Local AI Compliance Auditor for India's DPDP Act 2023 & Rules 2025"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

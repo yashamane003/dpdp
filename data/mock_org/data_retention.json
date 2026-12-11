@@ -1,0 +1,33 @@
+{
+  "organization_name": "FinServe Bharat Pvt. Ltd.",
+  "generated_at": "2026-12-11T09:36:26.846328+00:00",
+  "domain": "data_retention",
+  "records": [
+    {
+      "record_id": "RET-ACTIVE-301",
+      "entity_type": "Retention Policy Record",
+      "dataset_name": "active_loan_kyc_records",
+      "purpose_active": true,
+      "consent_withdrawn": false,
+      "inactive_days": 12,
+      "statutory_retention_required": true,
+      "statutory_basis": "RBI KYC Master Direction",
+      "erasure_pending": false,
+      "notes": "Active account retained under ongoing purpose and statutory RBI retention mandate."
+    },
+    {
+      "record_id": "RET-DORMANT-302",
+      "entity_type": "Retention Policy Record",
+      "dataset_name": "dormant_wallet_marketing_profiles",
+      "record_count": 42500,
+      "purpose_active": false,
+      "consent_withdrawn": true,
+      "days_since_consent_withdrawal": 95,
+      "inactive_days": 1530,
+      "pre_erasure_48h_notice_sent": false,
+      "statutory_retention_required": false,
+      "data_erased": false,
+      "notes": "42,500 dormant profiles inactive for >4 years (and withdrawn 95 days ago) still stored in primary DB without legal hold or erasure."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "organization_name": "FinServe Bharat Pvt. Ltd.",
+  "generated_at": "2026-12-11T09:36:26.846328+00:00",
+  "domain": "security_and_breaches",
+  "records": [
+    {
+      "record_id": "SEC-CORE-401",
+      "entity_type": "Security Control",
+      "system_name": "Core Ledger & KYC Vault",
+      "encryption_at_rest": "AES-256",
+      "encryption_in_transit": "TLS 1.3",
+      "pii_masking_enabled": true,
+      "rbac_enforced": true,
+      "access_log_retention_days": 400,
+      "notes": "Encrypted at rest/transit, masked PII, RBAC enforced, and 400-day log retention (>= 1 year Rule 6 baseline)."
+    },
+    {
+      "record_id": "SEC-ANALYTICS-402",
+      "entity_type": "Security Control",
+      "system_name": "BI Analytics Staging Bucket",
+      "encryption_at_rest": "none_plaintext_csv",
+      "encryption_in_transit": "TLS 1.2",
+      "pii_masking_enabled": false,
+      "contains_unmasked_fields": [
+        "pan_number",
+        "mobile_number",
+        "bank_account_no"
+      ],
+      "rbac_enforced": false,
+      "access_log_retention_days": 30,
+      "notes": "Unencrypted plaintext CSV exports with raw PAN/mobile/bank account numbers and only 30-day access logs (< 1-year Rule 6 requirement)."
+    },
+    {
+      "record_id": "BREACH-INC-2026-09",
+      "entity_type": "Personal Data Breach Incident",
+      "incident_summary": "Misconfigured cloud bucket exposed 18,400 customer KYC records",
+      "affected_data_principals": 18400,
+      "discovered_at": "2026-11-01T08:00:00Z",
+      "reported_to_dpbi_at": "2026-11-06T14:30:00Z",
+      "hours_to_notify_dpbi": 126.5,
+      "affected_users_notified": false,
+      "notes": "Breach reported to DPBI 126.5 hours after discovery (exceeds 72-hour SLA) and affected Data Principals still not notified."
+    }
+  ]
+}

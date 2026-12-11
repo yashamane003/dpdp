@@ -1,0 +1,31 @@
+{
+  "organization_name": "FinServe Bharat Pvt. Ltd.",
+  "generated_at": "2026-12-11T09:36:26.846328+00:00",
+  "domain": "org_governance",
+  "records": [
+    {
+      "record_id": "GOV-SDF-001",
+      "entity_type": "Significant Data Fiduciary Profile",
+      "notified_sdf": true,
+      "dpo_appointed": true,
+      "dpo_based_in_india": true,
+      "dpo_contact": "dpo@finservebharat.example",
+      "independent_data_auditor_appointed": false,
+      "last_dpia_date": "2024-03-10",
+      "dpia_overdue_months": 21,
+      "algorithmic_risk_assessment_done": false,
+      "notes": "Notified SDF has India-based DPO, but annual DPIA/independent audit is overdue and algorithmic risk check is missing."
+    },
+    {
+      "record_id": "GOV-GRV-002",
+      "entity_type": "Data Principal Rights & Grievance Redressal",
+      "grievance_officer_published": true,
+      "access_and_erasure_portal_live": true,
+      "average_resolution_days": 14,
+      "max_open_ticket_id": "GRV-2026-104",
+      "max_open_ticket_days": 112,
+      "rule_14_max_days_allowed": 90,
+      "notes": "Most grievances resolved in 14 days, but ticket GRV-2026-104 has remained unresolved for 112 days (>90 day ceiling)."
+    }
+  ]
+}

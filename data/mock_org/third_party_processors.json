@@ -1,0 +1,29 @@
+{
+  "organization_name": "FinServe Bharat Pvt. Ltd.",
+  "generated_at": "2026-12-11T09:36:26.846328+00:00",
+  "domain": "third_party_processors",
+  "records": [
+    {
+      "record_id": "PROC-CLOUD-501",
+      "entity_type": "Data Processor",
+      "vendor_name": "MeghCloud India Pvt. Ltd.",
+      "hosting_region": "ap-south-1 (Mumbai, India)",
+      "valid_dpa_signed": true,
+      "security_obligations_in_contract": true,
+      "cross_border_transfer": false,
+      "notes": "Domestic processor with signed DPA enforcing DPDP security & erasure clauses."
+    },
+    {
+      "record_id": "PROC-VENDOR-502",
+      "entity_type": "Data Processor",
+      "vendor_name": "GlobalMetric Insights LLC",
+      "hosting_region": "Outside India (unverified jurisdiction)",
+      "valid_dpa_signed": false,
+      "security_obligations_in_contract": false,
+      "cross_border_transfer": true,
+      "transfers_unmasked_pii": true,
+      "government_restriction_check_passed": false,
+      "notes": "External analytics vendor receiving unmasked Indian PII cross-border without a signed Data Processing Agreement."
+    }
+  ]
+}

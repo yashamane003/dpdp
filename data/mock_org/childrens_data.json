@@ -1,0 +1,31 @@
+{
+  "organization_name": "FinServe Bharat Pvt. Ltd.",
+  "generated_at": "2026-12-11T09:36:26.846328+00:00",
+  "domain": "childrens_data",
+  "records": [
+    {
+      "record_id": "CHILD-EDU-201",
+      "entity_type": "Minor Account Processing",
+      "user_id": "USR-TEEN-201",
+      "user_age": 14,
+      "is_minor_under_18": true,
+      "verifiable_parental_consent": true,
+      "parent_verification_method": "DigiLocker_Parent_Token_Verified",
+      "behavioral_tracking_enabled": false,
+      "targeted_advertising_enabled": false,
+      "notes": "Valid verifiable parental consent obtained; tracking and targeted ads disabled."
+    },
+    {
+      "record_id": "CHILD-EDU-202",
+      "entity_type": "Minor Account Processing",
+      "user_id": "USR-TEEN-202",
+      "user_age": 15,
+      "is_minor_under_18": true,
+      "verifiable_parental_consent": false,
+      "parent_verification_method": "self_declared_checkbox_only",
+      "behavioral_tracking_enabled": true,
+      "targeted_advertising_enabled": true,
+      "notes": "Child under 18 onboarded via self-declaration without verifiable parental consent; ad-tech behavioral profiling active."
+    }
+  ]
+}
